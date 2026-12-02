@@ -1,0 +1,47 @@
+
+--- QUIZ GAME MENU ---
+1. Easy
+2. Medium
+3. Hard
+4. Leaderboard
+5. Exit
+
+--- EASY LEVEL ---
+Enter your name: Enter your age: 
+Hello Sample! Let's start Easy level.
+
+Q1. Opposite of Fast?
+1. Big  2. Slow  3. Small  4. None  
+Enter answer: Incorrect! Correct answer is option 2
+
+Q2. Opposite of Ugly?
+1. Beautiful  2. Pretty  3. Handsome  4. None  
+Enter answer: Correct!
+
+Q3. Opposite of Happy?
+1. Sad  2. Angry  3. Excited  4. None  
+Enter answer: Correct!
+
+Q4. Opposite of Old?
+1. Young  2. New  3. Fresh  4. None  
+Enter answer: Correct!
+
+Q5. Opposite of Hot?
+1. Warm  2. Cool  3. Cold  4. None  
+Enter answer: Incorrect! Correct answer is option 3
+
+Final Score: 3 / 5
+Percentage: 60%
+Grade: B
+
+ Badge: Good 
+
+Do you want to play again? (y/n): 
+=====================================
+ Thank you,Sample for playing the Quiz!
+ Thank you for playing the Quiz!
+ Visit again 
+=====================================
+Hard_Game Destructor called
+Medium_Game Destructor called
+Easy_Game Destructor called

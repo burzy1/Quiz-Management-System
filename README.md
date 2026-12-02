@@ -58,3 +58,10 @@ Local history stores player information in plain text. Timing checks occur after
 ## License
 
 No new license is granted by this documentation. Check the repository for existing licensing terms before redistribution.
+
+<!-- verified-visuals -->
+## Application preview
+
+![Application preview](docs/execution.png)
+
+Actual execution output rendered as a terminal-style image. See [raw output](docs/run-output.txt) for the full transcript.
