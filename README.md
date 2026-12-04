@@ -1,6 +1,6 @@
 # Quiz Management System (C++)
 
-Console quiz showcasing abstract classes and polymorphism.
+C++ console quiz demonstrating abstract classes, polymorphism, difficulty levels, scoring and local history.
 
 ![Language](https://img.shields.io/badge/Project-C%2B%2B-2563eb) ![Scope](https://img.shields.io/badge/Scope-Academic%20project-64748b)
 
@@ -30,7 +30,7 @@ flowchart TD
 Clone the repository and open its root in a terminal. Windows commands below assume Python, Node.js or a GCC C++ compiler is available as appropriate.
 
 ```powershell
-git clone https://github.com/burhanahmad878/Quiz-Management-System.git
+git clone https://github.com/burzy1/Quiz-Management-System.git
 cd Quiz-Management-System
 g++ -std=c++17 3.cpp -o quiz.exe
 .\quiz.exe
@@ -53,7 +53,7 @@ Local history stores player information in plain text. Timing checks occur after
 
 ## Author
 
-[Burhan Ahmad](https://github.com/burhanahmad878) — Software Engineering student.
+[Burhan Ahmad](https://github.com/burzy1) — Software Engineering student.
 
 ## License
 
@@ -73,5 +73,5 @@ Actual execution output rendered as a terminal-style image. See [raw output](doc
 
 Statistics are refreshed weekly using GitHub repository data and default-branch commit history. Language percentages are based on GitHub-reported bytes; activity includes documentation changes and excludes automated analytics refresh commits. These are activity metrics, not code coverage or production-readiness scores.
 
-[View repository activity](https://github.com/burhanahmad878/Quiz-Management-System/graphs/commit-activity) | [Refresh workflow](https://github.com/burhanahmad878/Quiz-Management-System/actions/workflows/project-insights.yml)
+[View repository activity](https://github.com/burzy1/Quiz-Management-System/graphs/commit-activity) | [Refresh workflow](https://github.com/burzy1/Quiz-Management-System/actions/workflows/project-insights.yml)
 <!-- project-insights:end -->
