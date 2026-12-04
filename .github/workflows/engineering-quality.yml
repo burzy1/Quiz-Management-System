@@ -1,0 +1,17 @@
+name: Engineering Quality
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compile C++17 with warnings
+        run: g++ -std=c++17 -Wall -Wextra -Wpedantic 3.cpp -o /tmp/project-check
